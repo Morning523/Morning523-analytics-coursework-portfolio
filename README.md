@@ -22,7 +22,6 @@ Business-case write-ups (strategy and commercial analysis, not code), built on p
 
 | Case | Question and approach |
 |---|---|
-| [Prioritising four business cases at Citi](case-studies/citi-business-prioritisation/README.md) | Individual case: which of four workstreams (audit remediation, structured notes growth, UI/UX, valuation AI) should a bank focus on first, using only public evidence? |
 | [Biofuel market entry strategy](case-studies/biofuel-market-entry-strategy/README.md) | Case competition: should an oil & gas major enter biofuels, and how should it structure the entry (JV, M&A, organic growth)? Financial modelling, risk assessment, financing comparison. |
 
 ## How to read this repository
@@ -33,7 +32,7 @@ Business-case write-ups (strategy and commercial analysis, not code), built on p
 
 ## Teamwork and AI assistance
 
-Most analytics projects are coursework completed with teams and are labelled accordingly; the underground temperature statistics project and the Citi business case are individual work. I contributed substantially to the team work; my earlier estimate of approximately 80–90% applies to coursework I previously described, not automatically to every notebook in this repository. I do not claim sole authorship of every file. The original R assessment declaration states that Gemini and ChatGPT supported code debugging, example approaches, and language polishing; those suggestions were interpreted and adapted for the coursework. For the biofuel case competition, teammates' names are intentionally not published; only my own contribution is attributed.
+Most analytics projects are coursework completed with teams and are labelled accordingly; the underground temperature statistics project is individual work. I contributed substantially to the team work; my earlier estimate of approximately 80–90% applies to coursework I previously described, not automatically to every notebook in this repository. I do not claim sole authorship of every file. The original R assessment declaration states that Gemini and ChatGPT supported code debugging, example approaches, and language polishing; those suggestions were interpreted and adapted for the coursework. For the biofuel case competition, teammates' names are intentionally not published; only my own contribution is attributed.
 
 ## Data and reuse
 
