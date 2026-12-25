@@ -10,7 +10,7 @@ Five-person case competition team, under the name "CrossBridge". I led market an
 
 ## Approach
 
-1. **Strategic necessity** — regulatory mandates (UK Net Zero 2025, RTFO rising to 20% by 2030, SAF mandate rising to 10%) plus competitor moves (BP, Phillips 66, EET already investing) made entry effectively unavoidable.
+1. **Strategic necessity** — regulatory mandates (UK Net Zero 2050, RTFO rising to 20% by 2030, SAF mandate rising to 10%) plus competitor moves (BP, Phillips 66, EET already investing) made entry effectively unavoidable.
 2. **Capability fit** — Aether's brownfield refinery assets, existing distribution, and stable cash profile (~$1bn/year) gave it a structural cost advantage (~25% below a greenfield build) over a from-scratch entrant.
 3. **Entry model** — a two-track structure: a 50/50 joint venture with an established HVO/SAF technology partner for processing (de-risking CAPEX), plus organic distribution through Aether's own retail/B2B network (capturing 100% of blending margin).
 4. **Return profile** — a phased $180M cash equity commitment (plus an in-kind refinery-site contribution) modelled to 31.9% IRR, $113.1M NPV over 10 years, with payback in year 6.

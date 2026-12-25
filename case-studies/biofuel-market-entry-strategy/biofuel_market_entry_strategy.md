@@ -6,7 +6,7 @@
 
 **Question:** should Aether enter biofuels, and how should it structure the entry?
 
-1. **Is entry strategically necessary?** Yes — regulation, competition and investor pressure make entry effectively unavoidable: UK Net Zero 2025 legally binding targets, RTFO rising from 15.7% to 20% by 2030, the SAF mandate rising from 3.6% to 10%, competitors (BP, Phillips 66, EET) already investing, and investor ESG pressure to diversify.
+1. **Is entry strategically necessary?** Yes — regulation, competition and investor pressure make entry effectively unavoidable: UK Net Zero 2050 legally binding targets, RTFO rising from 15.7% to 20% by 2030, the SAF mandate rising from 3.6% to 10%, competitors (BP, Phillips 66, EET) already investing, and investor ESG pressure to diversify.
 2. **Does Aether have the capability to scale?** Yes — brownfield refinery assets (in-kind value ~$80–120M), capital agility ($180M cash for 50% ownership of the JV), transferable chemical-processing know-how, and an existing distribution/off-take network give Aether a structural advantage over a from-scratch entrant.
 3. **What entry model maximises value?** A two-track structure: a 50/50 joint venture for processing (sharing capex and technology risk) plus organic growth in distribution (keeping 100% of blending margin, zero new capex via terminal retrofit).
 4. **Does it create sufficient return?** Yes — modelled at 31.9% IRR on $180M cash equity, with manageable downside risk through hedging, alternative sourcing, and off-take agreements.
